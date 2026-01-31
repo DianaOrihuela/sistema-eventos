@@ -1,0 +1,186 @@
+#estadoInicial {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    color: #475569;
+    font-style: italic;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+/* FILTROS */
+
+.filtros {
+    display: grid;
+    grid-template-columns: minmax(200px, 400px);
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filtros label {
+    font-size: 0.85rem;
+    color: #475569;
+    font-weight: bold;
+}
+
+.filtros select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    font-size: 0.9rem;
+    background-color: white;
+}
+
+
+/* INFO EVENTO */
+.evento-info {
+    margin-bottom: 20px;
+}
+
+.evento-info p {
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+/* CONTADORES */
+.contadores {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.contador {
+    flex: 1;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.contador strong {
+    font-size: 1.8rem;
+}
+
+.contador.asistentes {
+    border-left: 6px solid #2563eb;
+}
+
+.contador.ponentes {
+    border-left: 6px solid #f97316;
+}
+
+/* TABS */
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tab {
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: #e5e7eb;
+    font-weight: bold;
+}
+
+.tab.active {
+    background: #2563eb;
+    color: white;
+}
+
+/* TABLA */
+.tabla table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tabla th,
+.tabla td {
+    padding: 12px;
+    text-align: left;
+    font-size: 0.85rem;
+}
+
+.tabla thead {
+    background: #f1f5f9;
+}
+
+.tabla tr:hover {
+    background: #f8fafc;
+}
+
+/* TARJETAS PONENTE */
+.tarjetas {
+    display: grid;
+    gap: 20px;
+}
+
+.ponente-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.bio {
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+/* ESTADÍSTICAS */
+.estadisticas {
+    display: grid;
+    gap: 20px;
+}
+
+.grafico {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* OCULTAR */
+.oculto {
+    display: none;
+}
+
+.mensaje-vacio {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    color: #475569;
+    font-style: italic;
+    font-size: 0.95rem;
+    margin-top: 20px;
+}
+
+.barras {
+    margin-top: 10px;
+}
+
+.barra {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.barra span {
+    width: 120px;
+    font-size: 0.85rem;
+}
+
+.barra div {
+    height: 18px;
+    background-color: #2563eb;
+    border-radius: 4px;
+}

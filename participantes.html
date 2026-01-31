@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Participantes del Evento</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/participantes.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Eventos Andromeda</div>
+
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="registro.html">Registrar Participante</a>
+        <a href="participantes.html" class="active">Ver Participantes</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <!-- SELECTOR DE EVENTO -->
+    <section class="filtros">
+        <label for="selectorEvento">Evento:</label>
+        <select id="selectorEvento">
+            <option value="">Selecciona un evento</option>
+        </select>
+    </section>
+
+    <!-- MENSAJES DE ESTADO -->
+    <p id="loaderParticipantes" class="loader" style="display:none;">
+        Cargando evento...
+    </p>
+
+    <p id="mensajeCargaParticipantes" class="mensaje-info" style="display:none;">
+        Evento cargado exitosamente
+    </p>
+
+    <section id="estadoInicial">
+        <p>
+            Por favor, selecciona un evento para ver los participantes y estadísticas.
+        </p>
+        
+    </section>
+
+    <!-- INFO DEL EVENTO -->
+    <section class="evento-info">
+        <h2 id="eventoNombre"></h2>
+        <p id="eventoMeta"></p>
+    </section>
+
+    <!-- CONTADORES -->
+    <section class="contadores">
+        <div class="contador asistentes">
+            <strong id="totalAsistentes">0</strong>
+            <span>Asistentes</span>
+        </div>
+
+        <div class="contador ponentes">
+            <strong id="totalPonentes">0</strong>
+            <span>Ponentes</span>
+        </div>
+    </section>
+
+    <!-- PESTAÑAS -->
+    <section class="tabs">
+        <button class="tab active" data-tab="asistentes">Asistentes</button>
+        <button class="tab" data-tab="ponentes">Ponentes</button>
+        <button class="tab" data-tab="estadisticas">Estadísticas</button>
+    </section>
+
+
+    <!-- LISTA ASISTENTES -->
+    <section class="tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Email</th>
+                    <th>Empresa</th>
+                    <th>Nivel</th>
+                    <th>Fecha registro</th>
+                </tr>
+            </thead>
+            <tbody id="listaAsistentes">
+                
+            </tbody>
+        </table>
+        <p id="mensajeAsistentesVacio" class="mensaje-vacio oculto">
+            No hay asistentes registrados para este evento.
+        </p>
+    </section>
+
+    <!-- LISTA PONENTES -->
+    <section class="tarjetas oculto" id="listaPonentes">
+        <p id="mensajePonentesVacio" class="mensaje-vacio oculto">
+            No hay ponentes registrados para este evento.
+        </p>
+    </section>
+    
+
+    <!-- ESTADÍSTICAS -->
+    <section class="estadisticas oculto" id="seccionEstadisticas">
+
+        <div class="grafico">
+            <h4>Distribución por nivel de experiencia</h4>
+            <div id="graficoNivel" class="barras"></div>
+        </div>
+
+        <div class="grafico">
+            <h4>Distribución por ciudad</h4>
+            <div id="graficoCiudad" class="barras"></div>
+        </div>
+
+        <div class="grafico">
+            <h4>Ratio asistentes / ponentes</h4>
+            <p id="ratio"></p>
+        </div>
+
+        <div class="grafico">
+            <h4>Registros por día</h4>
+            <div id="graficoDias" class="barras"></div>
+        </div>
+
+    </section>
+
+
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/participantes.js"></script>
+</body>
+</html>

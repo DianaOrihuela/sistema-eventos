@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Participante</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/registro.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Eventos Andromeda</div>
+
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="registro.html" class="active">Registrar Participante</a>
+        <a href="participantes.html">Ver Participantes</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <h2>Registro de Participante</h2>
+
+    <!-- SELECCIÓN DE EVENTO -->
+    <section class="bloque-form">
+        <h3>Evento</h3>
+
+        <select id="selectEvento" required>
+            <option value="">Selecciona un evento</option>
+        </select>
+    </section>
+
+    <!-- FORMULARIO -->
+    <form class="formulario">
+
+        <!-- TIPO DE PARTICIPANTE -->
+        <section class="bloque-form">
+            <h3>Tipo de participante</h3>
+
+            <label>
+                <input type="radio" name="tipo" value="asistente" required>
+                Asistente
+            </label>
+
+            <label>
+                <input type="radio" name="tipo" value="ponente">
+                Ponente
+            </label>
+        </section>
+
+        <!-- DATOS GENERALES -->
+        <section class="bloque-form">
+            <h3>Datos Generales</h3>
+
+            <div class="campo">
+                <label>Nombre completo <span>*</span></label>
+                <input type="text" required>
+            </div>
+
+            <div class="campo">
+                <label>Email <span>*</span></label>
+                <input type="email" name="email" required>
+            </div>
+
+            <div class="campo">
+                <label>Teléfono</label>
+                <input type="tel" name="telefono">
+            </div>
+
+            <div class="campo">
+                <label>Empresa / Institución</label>
+                <input type="text" name="institucion">
+            </div>
+
+            <div class="campo">
+                <label>País / Ciudad</label>
+                <input type="text" name="procedencia">
+            </div>
+        </section>
+
+        <!-- CAMPOS ASISTENTE -->
+        <section class="bloque-form" id="formAsistente">
+            <h3>Información para Asistentes</h3>
+
+            <div class="campo">
+                <label>Nivel de experiencia</label>
+                <select>
+                    <option>Básico</option>
+                    <option>Intermedio</option>
+                    <option>Avanzado</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label>Áreas de interés</label>
+                <input type="text" placeholder="IA, Negocios, Educación...">
+            </div>
+
+            <label class="checkbox">
+                <input type="checkbox">
+                Requiere certificado
+            </label>
+        </section>
+
+        <!-- CAMPOS PONENTE -->
+        <section class="bloque-form" id="formPonente">
+            <h3>Información para Ponentes</h3>
+
+            <div class="campo">
+                <label>Título de la ponencia</label>
+                <input type="text">
+            </div>
+
+            <div class="campo">
+                <label>Duración estimada (minutos)</label>
+                <input type="number">
+            </div>
+
+            <div class="campo">
+                <label>Requerimientos técnicos</label>
+                <textarea rows="3"></textarea>
+            </div>
+
+            <div class="campo">
+                <label>Biografía profesional</label>
+                <textarea rows="4"></textarea>
+            </div>
+
+            <div class="campo">
+                <label>Redes sociales / links</label>
+                <input type="url">
+            </div>
+        </section>
+
+        <!-- ACCIONES -->
+        <section class="acciones-form">
+            <button type="submit" class="btn primario">Registrar</button>
+            <a href="index.html" class="btn secundario">Cancelar</a>
+            <a href="participantes.html" class="btn outline">Ver participantes</a>
+        </section>
+
+    </form>
+
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/registro.js"></script>
+</body>
+</html>

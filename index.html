@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Eventos</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/eventos.css">
+</head>
+<body>
+<header class="header">
+    <div class="logo">Eventos Andromeda</div>
+
+    <nav class="nav">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="registro.html">Registrar Participante</a>
+        <a href="participantes.html">Ver Participantes</a>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="filtros">
+        <input type = "text" id="buscador" placeholder="Buscar evento por nombre">
+        <select id="filtroCategoria">
+            <option value="todos">Todas las categorías</option>
+            <option value="tecnologia">Tecnología</option>
+            <option value="negocios">Negocios</option>
+            <option value="educacion">Educación</option>
+            <option value="salud">Salud</option>
+        </select>
+        
+        <input type="date" id="filtro-fecha">
+        <select id="ordenar">
+            <option value="">Ordenar por</option>
+            <option value="fecha">Más recientes</option>
+            <option value="participantes">Más participantes</option>
+            <option value="nombre">Nombre A-Z</option>
+        </select>
+
+        <button id="btnBuscar" class="btn primario">
+            Buscar
+        </button>
+
+        <button id="btnLimpiar" class="btn secundario">
+            Limpiar filtros
+        </button>
+    </section>
+
+    <p id="mensajeBusqueda" class="mensaje-info" style="display:none;">
+        Eventos cargados exitosamente
+    </p>
+    <p id="loaderEventos" class="loader" style="display:none;">
+        Cargando eventos...
+    </p>
+
+
+
+    <section class="lista-eventos" id="lista-eventos"></section>
+    <p id="mensajeEventosVacio" class="mensaje-vacio" style="display:none;">
+        No se encontraron eventos con esos criterios.
+    </p>
+
+
+</main>
+<script src="js/data.js"></script>
+<script src="js/eventos.js"></script>
+</body>
+</html>
